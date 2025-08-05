@@ -1,0 +1,9 @@
+[requires]
+libusb/1.0.26
+
+[generators]
+CMakeToolchain
+CMakeDeps
+
+[options]
+
